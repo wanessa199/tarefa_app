@@ -1,0 +1,92 @@
+/* Reset CSS Global Completo */
+
+/* Box sizing universal */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remoção de margens e paddings padrão */
+body,
+h1, h2, h3, h4, h5, h6,
+p, blockquote, pre,
+dl, dd, ol, ul,
+figure, hr,
+fieldset, legend {
+  margin: 0;
+  padding: 0;
+}
+
+/* Remoção de listas */
+ul, ol {
+  list-style: none;
+}
+
+/* Remoção de estilos de links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remoção de estilos de imagens */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+/* Remoção de estilos de formulários */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  outline: none;
+}
+
+/* Botões e interações */
+button {
+  cursor: pointer;
+}
+
+/* HTML e Body */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  line-height: 1.5;
+  text-rendering: optimizeSpeed;
+  font-family: sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+/* Tabelas */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Códigos e pré-formatados */
+pre, code {
+  font-family: monospace;
+  font-size: 1em;
+}
+
+/* Placeholder */
+::placeholder {
+  color: #888;
+  opacity: 1;
+}
+
+/* Seleção de texto */
+::selection {
+  background: #b3d4fc;
+  color: #000;
+}
